@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://c6sv2nat2ue58"]
+
+[ext_resource type="Texture2D" uid="uid://hey2xy6pk2e6" path="res://assets/atlases/terrain_atlas.png" id="1_1vr6f"]
+[ext_resource type="Script" uid="uid://dk1atiyli5a4h" path="res://scripts/terrain.gd" id="2_1vr6f"]
+[ext_resource type="Script" uid="uid://bictkovvo73aw" path="res://scripts/camera_world.gd" id="3_mb8ip"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kyxsw"]
+texture = ExtResource("1_1vr6f")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+1:0/0 = 0
+1:0/0/terrain_set = 0
+1:0/0/terrain = 0
+2:0/0 = 0
+2:0/0/terrain_set = 0
+2:0/0/terrain = 0
+3:0/0 = 0
+3:0/0/terrain_set = 0
+3:0/0/terrain = 0
+4:0/0 = 0
+4:0/0/terrain_set = 0
+4:0/0/terrain = 0
+0:1/0 = 0
+0:1/0/terrain_set = 0
+0:1/0/terrain = 0
+1:1/0 = 0
+1:1/0/terrain_set = 0
+1:1/0/terrain = 0
+2:1/0 = 0
+2:1/0/terrain_set = 0
+2:1/0/terrain = 0
+3:1/0 = 0
+3:1/0/terrain_set = 0
+3:1/0/terrain = 0
+4:1/0 = 0
+4:1/0/terrain_set = 0
+4:1/0/terrain = 0
+0:2/0 = 0
+0:2/0/terrain_set = 0
+0:2/0/terrain = 0
+1:2/0 = 0
+1:2/0/terrain_set = 0
+1:2/0/terrain = 0
+2:2/0 = 0
+2:2/0/terrain_set = 0
+2:2/0/terrain = 0
+3:2/0 = 0
+3:2/0/terrain_set = 0
+3:2/0/terrain = 0
+4:2/0 = 0
+4:2/0/terrain_set = 0
+4:2/0/terrain = 0
+
+[sub_resource type="TileSet" id="TileSet_jypx5"]
+tile_size = Vector2i(32, 32)
+terrain_set_0/mode = 0
+terrain_set_0/terrain_0/name = "Terrain 0"
+terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
+sources/0 = SubResource("TileSetAtlasSource_kyxsw")
+
+[node name="World_Surface" type="Node2D" unique_id=2023432561]
+
+[node name="TerrainLayer" type="TileMapLayer" parent="." unique_id=1405857970]
+tile_set = SubResource("TileSet_jypx5")
+script = ExtResource("2_1vr6f")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2147221041]
+script = ExtResource("3_mb8ip")
